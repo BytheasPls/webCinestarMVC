@@ -45,5 +45,7 @@ namespace webCinestar.Controllers.dao
             clsDB.Sentencia("sp_getCinePeliculas " + idCine);
             return new CinePelicula().getList(clsDB.getRegistros());
         }
+
+        
     }
 }

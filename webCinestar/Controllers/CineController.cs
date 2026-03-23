@@ -16,7 +16,7 @@ namespace webCinestar.Controllers
         }
 
         //Obtenemos las peliculas
-        public IActionResult Inicio()
+        public IActionResult Inicio() 
         {
             return View();
         }
@@ -32,6 +32,7 @@ namespace webCinestar.Controllers
             var Cine = _daoCine.getCine(idCine);
             ViewBag.lstCineTarifas = _daoCine.getCineTarifas(idCine);
             ViewBag.lstCinePeliculas = _daoCine.getCinePeliculas(idCine);
+            Debug.WriteLine(idCine);
             return View(Cine);
         }
 

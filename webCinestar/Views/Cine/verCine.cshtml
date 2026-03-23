@@ -37,7 +37,7 @@
 				<div class="celda-cabecera">Películas</div>
 				<div class="celda-cabecera">Horarios</div>
 			</div>
-			bolFila = false;
+			@{ bolFila = false; }
 			@foreach( var oCinePelicula in lstCinePeliculas)
 			{
 				css = bolFila ? "fila" : "fila impar";

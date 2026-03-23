@@ -18,6 +18,7 @@ namespace webCinestar.Models
 
 
         public Cine() { }
+
         public Cine( string[] aRegistro )
         {
             setRegistro( aRegistro );

@@ -44,8 +44,11 @@ namespace webCinestar.Controllers.db
 
                 int i = 0;
                 string[][] mRegistros = new string[dt.Rows.Count][];
-                foreach (DataRow dr in dt.Rows) 
-                    mRegistros[i++] = Array.ConvertAll(dt.Rows[0].ItemArray, x => x.ToString().Trim());
+                foreach (DataRow dr in dt.Rows)
+                {
+                    mRegistros[i++] = Array.ConvertAll(dr.ItemArray, x => x.ToString().Trim());
+                }
+                    
                 return mRegistros;
             }
             catch (Exception ex)
